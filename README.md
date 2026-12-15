@@ -30,18 +30,17 @@ Deployed the RealChat application on **AWS EC2 (Ubuntu Server 24.04)**.
 ### Deployment Architecture
 
 ```text
-User Browser
-     |
-     v
 AWS EC2 (Ubuntu)
-     |
-   Nginx
-   /   \
-React   API + Socket.IO
-          |
-       Node.js
-          |
-      MongoDB Atlas
+       |
+      Nginx
+     /     \
+Frontend   Backend requests
+              |
+         PM2 manages
+              |
+       Node.js + Express
+              |
+       MongoDB Atlas
 ```
 
 ## Deployment Screenshots
